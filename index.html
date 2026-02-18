@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Valentine's Day Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header>
+    <div class="container header-flex">
+      <div>
+        <h1>My Valentine Website</h1>
+        <p class="subtitle">I made you a tiny website</p>
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#note">Note</a></li>
+          <li><a href="#plan">Plan</a></li>
+          <li><a href="#ask">Ask</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="note">
+
+      <img 
+        src="CouplePic.jpeg"
+        class="img"
+        alt="Picture of us before college started"
+        class = "img"
+      />
+
+      <p id="LDS">
+        Long Distance Sucks
+      </p>
+      <p>
+        I thought that creating a website for Valentine's Day is fitting, considering I can't hand deliver flowers. This website serves as not only a proposal, but an active countdown to my next visit back to Maine.
+      </p>
+      <p id="countdown">
+        Countdown
+      </p>
+      <p>
+        Skip to the gift reveal already: 
+        <a href="https://stlouisarts.org/valentines-day-2025/" target="_blank">Date ideas for next visit</a> |
+        <a href="#plan">Gift Reveal</a> |
+        <a href="#ask">Jump to the question</a>
+      </p>
+    </section>
+
+    <section id="plan">
+      <h2>Gift Reveal</h2>
+
+      <div class="flex-row">
+
+        <button id="toggleButton">Show Gift p1</button>
+        <section id="gift1" class="card" hidden>
+        <h3>Perfume</h3>
+          <ul>
+            <li>The specific one is still a secret</li>
+            <li>You can also take this as a coupon for a gift card if you have a better idea</li>
+            <li>Notes of vanilla and berries</li>
+          </ul>
+        </div>
+        </section>
+        <button id="secondToggle">Show Gift p2</button>
+        <section id="gift2"class="card" hidden>
+        <div class="card">
+          <h3>Classic Flowers</h3>
+          <ol>
+            <li>Beautiful Assorted Flowers</li>
+            <li>I'll probably have my brother drop them off</li>
+            <li>Expect Chocolates, too.</li>
+          </ol>
+        </div>
+        
+      </div>
+      </section>
+      <br><br>
+      <div>
+        <div class="table">
+        <table>
+            <tr>
+             <th>Future Planned Visits (me to you or you to me)</th>
+             <th>Date</th>
+            </tr>
+            <tr>
+             <td>Home</td>
+             <td>Early March</td>
+            </tr>
+            <tr>
+             <td>St.Louis</td>
+             <td>Mid April</td>
+            </tr>
+        </table>
+      </div>
+      </div>
+      <br>
+      <p>
+        Interesting fact about Valentine's Day: It wasn't originally about romance. It likely started as an ancient Roman festival called Lupercalia, celebrated in mid February. It was focused on fertility and purification. </p>
+       <p> <br>
+        Later, in the 1300s, the English poet Geoffrey Chaucer wrote that birds choose their mates on Valentine's Day, connecting the holiday to love. From there, it grew into what it is today.
+      </p>
+    <section id="ask">
+      <h2>Will you be my Valentine?</h2>
+
+      <div class="flex-row">
+
+        <div class="card">
+          <form id="valentineForm">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" required />
+
+            <label for="choice">Gift Choice</label>
+            <select id="choice" required>
+              <option value="">Select</option>
+              <option>Perfume</option>
+              <option>Gift Card</option>
+            </select>
+
+            <label>
+              <input type="radio" name="ans" value="yes" required />
+              Yes
+            </label>
+
+            <label>
+              <input type="radio" name="ans" value="no" />
+              No
+            </label>
+
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Your Response</h3>
+          <p id="resultText">Fill out the form and submit.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
